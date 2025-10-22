@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
+.child{
+    background-color: deeppink;
+    color: lightcyan;
+    padding: 20px;
+    font-size: 30px;
+}
+
+#check{
+    display: none;
+}
+
+
+.i{
+    font-size: 2rem;
+
+    display: none;
+}
+
+@media screen and (width < 600px){
+    .container{
+        display: none;
+    }
+    .i{
+        display: block;
+    }
+
+     #check:checked+.container {
+        display: flex;
+        flex-direction: column;
+        width: fit-content;
+    }
+    
+}
